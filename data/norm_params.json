@@ -1,17 +1,17 @@
 {
-  "computed_at": "2026-11-29",
+  "computed_at": "2026-11-30",
   "params": {
     "all_hyoka_cnt_latest": {
       "min": 0.0,
-      "max": 22644.679999999862
+      "max": 22232.060000000027
     },
     "all_point_latest": {
       "min": 0.0,
-      "max": 213155.22999999835
+      "max": 208709.98000000045
     },
     "monthly_point_latest": {
       "min": 0.0,
-      "max": 27609.520000000004
+      "max": 28021.51999999991
     },
     "impression_cnt_latest": {
       "min": 0.0,
@@ -19,7 +19,7 @@
     },
     "bm_view_ratio": {
       "min": 0.0,
-      "max": 0.2951606460443514
+      "max": 0.2951780943782784
     }
   }
 }
